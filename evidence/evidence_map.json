@@ -1,0 +1,41 @@
+{
+  "team_id": "复赛序号",
+  "task_id": "需求A",
+  "task_evidence": {
+    "problem_boundary": [
+      {
+        "file": "evidence/01_diagnosis/需求边界.md"
+      }
+    ],
+    "workflow_structure": [
+      {
+        "file": "workflow.json"
+      }
+    ],
+    "source_and_evidence": [
+      {
+        "file": "evidence/02_sources/资料引用.md"
+      }
+    ],
+    "data_and_rules": [
+      {
+        "file": "outputs/需求A_数据与规则处理.md"
+      }
+    ],
+    "human_collaboration": [
+      {
+        "file": "outputs/需求A_人工复核记录.md"
+      }
+    ],
+    "delivery_quality": [
+      {
+        "file": "outputs/需求A_诊断报告.md"
+      }
+    ],
+    "ai_process": [
+      {
+        "file": "evidence/04_ai_process/AI沟通过程记录.md"
+      }
+    ]
+  }
+}
